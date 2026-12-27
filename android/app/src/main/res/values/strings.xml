@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فاکتور ساز</string>
+    <string name="shortcut_server_settings_short">تنظیمات سرور</string>
+    <string name="shortcut_server_settings_long">مدیریت آدرس سرور اصلی و پشتیبان ایران</string>
+    <string name="shortcut_clear_cache_short">پاک‌سازی کش</string>
+    <string name="shortcut_clear_cache_long">پاک‌سازی حافظه موقت برنامه</string>
+    <string name="offline_title">ارتباط با سرور برقرار نشد</string>
+    <string name="offline_subtitle">اتصال اینترنت یا دسترس‌پذیری سرور را بررسی کنید و دوباره تلاش نمایید.</string>
+    <string name="btn_retry">تلاش مجدد</string>
+    <string name="btn_switch_backup">اتصال به سرور پشتیبان ایران</string>
+    <string name="btn_switch_primary">بازگشت به سرور اصلی</string>
+    <string name="btn_server_settings">تنظیمات آدرس سرورها</string>
+    <string name="exit_confirm_toast">برای خروج دوباره دکمه بازگشت را بزنید</string>
+</resources>
